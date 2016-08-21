@@ -2,4 +2,24 @@ Used in lexical analysis, this alphabet is inspired in script languages like pyt
 
 ## Simple Structures
 
+### Types
+* Integer
+* Float
+* String
+
+### Operators
+* Add
+* Subtract
+* Multiply
+* Divide
+
+### Control statements
+* if
+* else
+* while
+* for
+* functions/methods
+
 ## Sample code
+
+Showcase here
