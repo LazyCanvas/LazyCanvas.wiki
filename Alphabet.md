@@ -6,6 +6,9 @@ Used in lexical analysis, this alphabet is inspired in script languages like pyt
 * Integer
 * Float
 * String
+* Line
+* Circle
+* Square
 
 ### Operators
 * Add
