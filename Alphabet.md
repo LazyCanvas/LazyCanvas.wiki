@@ -31,7 +31,7 @@ Used in lexical analysis, this alphabet is inspired in script languages like pyt
 
 Draws a simple circle in coordinate (100, 100)
 
-```
+``` ruby
 circle = Circle.new(50)
 circle.position(100, 100)
 circle.background('red') # hexa or by name
@@ -39,7 +39,7 @@ circle.lineWidth(2) # in pixels
 ```
 
 Result
-```
+``` javascript
 ctx.beginPath();
 ctx.arc(100, 100, 50, 0, 2 * Math.PI, false);
 ctx.fillStyle = "red";
@@ -50,7 +50,7 @@ ctx.stroke();
 
 
 Draws a simple triangle with rects of one canvas element
-```
+``` ruby
 # To be called any times
 def doTriangle(x, y, l)
    line1 = Line(x, y, x + l, y + l)
@@ -64,20 +64,28 @@ def doTriangle(x, y, l)
 end
 ```
 
-```
+``` javascript
 function draw(x, y, l) {
   ctx.beginPath();
   ctx.moveTo(x, y);
+  ctx.strokeStyle = "red";
   ctx.lineTo(x + l, y + l);
+  ctx.stroke();
+  ctx.beginPath();
+  ctx.moveTo(x + l, y + l);
+  ctx.strokeStyle = "green";
   ctx.lineTo(x - l, y + l);
+  ctx.stroke();
+  ctx.beginPath();
+  ctx.moveTo(x - l, y + l);
+  ctx.strokeStyle = "blue";
   ctx.lineTo(x, y);
-
   ctx.stroke();
 }
 ```
 
 Draws with loop
-```
+``` ruby
 for x in 3.times
    ...
 end
