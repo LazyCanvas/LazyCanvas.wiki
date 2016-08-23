@@ -16,40 +16,70 @@ Used in lexical analysis, this alphabet is inspired in script languages like pyt
 ### Control statements
 * if
 * else
-* while
-* for
+* loop
 * function
 * draw
 
+### Objects
+* Circle
+* Arc
+* Line
+* Rectangle
+* Elipse
+
 ## Sample code
 
-Draws a simple circle in coordinate (100, 100) of one canvas element
+Draws a simple circle in coordinate (100, 100)
 
 ```
-draw circle(r) in (100, 100)
-   background('red') # hexa or by name
-   lineWidth(2) # in pixels
-end
+circle = Circle.new(50)
+circle.position(100, 100)
+circle.background('red') # hexa or by name
+circle.lineWidth(2) # in pixels
 ```
+
+Result
+```
+ctx.beginPath();
+ctx.arc(100, 100, 50, 0, 2 * Math.PI, false);
+ctx.fillStyle = "red";
+ctx.fill();
+ctx.lineWidth = 2;
+ctx.stroke();
+```
+
 
 Draws a simple triangle with rects of one canvas element
 ```
 # To be called any times
-function doTriangle(x, y, l)
-   moveTo(x, y) # init from this point
+def doTriangle(x, y, l)
+   line1 = Line(x, y, x + l, y + l)
+   line1.color('red')
 
-   lineWidth(2) # set line width in px
+   line2 = Line(x + l, y + l, x - l, y + l)
+   line2.color('green')
 
-   draw rect(l, l)
-      lineColor('blue') # set line color
-   end
-
-   draw rect(l/2, l/2)
-      lineColor('red') # set line color
-   end
-
-   draw rect(x, y)
-      lineColor('green') # set line color
-   end
+   line3 = Line(x - l, y + l, x, y)
+   line3.color('blue')
 end
+```
+
+```
+function draw(x, y, l) {
+  ctx.beginPath();
+  ctx.moveTo(x, y);
+  ctx.lineTo(x + l, y + l);
+  ctx.lineTo(x - l, y + l);
+  ctx.lineTo(x, y);
+
+  ctx.stroke();
+}
+```
+
+Draws with loop
+```
+for x in 3.times
+   ...
+end
+
 ```
