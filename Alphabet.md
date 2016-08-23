@@ -84,10 +84,3 @@ function draw(x, y, l) {
 }
 ```
 
-Draws with loop
-``` ruby
-for x in 3.times
-   ...
-end
-
-```
