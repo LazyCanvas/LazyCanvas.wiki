@@ -65,7 +65,7 @@ end
 ```
 
 ``` javascript
-function draw(x, y, l) {
+function doTriangle(x, y, l) {
   ctx.beginPath();
   ctx.moveTo(x, y);
   ctx.strokeStyle = "red";
