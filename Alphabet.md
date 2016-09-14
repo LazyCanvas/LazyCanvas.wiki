@@ -14,11 +14,13 @@ Used in lexical analysis, this alphabet is inspired in script languages like pyt
 * Exponential
 
 ### Control statements
-* if
-* else
-* loop
-* function
-* draw
+* if - conditional control
+* else - conditional control
+* for - looping
+
+### Functions
+* def - block of statments
+* draw - command to draw a object
 
 ### Objects
 * Circle
