@@ -90,7 +90,7 @@ Result
 ```
  A simple for
 
-```
+``` ruby
   circle = Circle.new
   circle.x = 100
   circle.y = 100
