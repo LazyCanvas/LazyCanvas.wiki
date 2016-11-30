@@ -19,7 +19,6 @@ Used in lexical analysis, this alphabet is inspired in script languages like pyt
 * for - looping
 
 ### Functions
-* def - block of statments
 * draw - command to draw a object
 
 ### Objects
@@ -34,7 +33,7 @@ Used in lexical analysis, this alphabet is inspired in script languages like pyt
 Draws a simple circle in coordinate (100, 100)
 
 ``` ruby
-circle = Circle.new(50)
+circle = Circle.new
 circle.position(100, 100)
 circle.background('red') # hexa or by name
 circle.lineWidth(2) # in pixels
@@ -53,8 +52,10 @@ ctx.stroke();
 
 Draws a simple triangle with rects of one canvas element
 ``` ruby
-# To be called any times
-def doTriangle(x, y, l)
+   x = 100
+   y = 10
+   l = 100
+
    line1 = Line(x, y, x + l, y + l)
    line1.color('red')
 
@@ -63,11 +64,13 @@ def doTriangle(x, y, l)
 
    line3 = Line(x - l, y + l, x, y)
    line3.color('blue')
-end
+
 ```
 
 ``` javascript
-function doTriangle(x, y, l) {
+  var x=100;
+  var y=10;
+  var l=100;
   ctx.beginPath();
   ctx.moveTo(x, y);
   ctx.strokeStyle = "red";
@@ -83,6 +86,6 @@ function doTriangle(x, y, l) {
   ctx.strokeStyle = "blue";
   ctx.lineTo(x, y);
   ctx.stroke();
-}
+
 ```
 
