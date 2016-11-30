@@ -65,7 +65,7 @@ Draws a simple triangle with rects of one canvas element
    line3 = Line(x - l, y + l, x, y)
    line3.color('blue')
 
-```
+Result
 
 ``` javascript
   var x=100;
@@ -88,4 +88,14 @@ Draws a simple triangle with rects of one canvas element
   ctx.stroke();
 
 ```
+ A simple for
 
+  circle = Circle.new
+  circle.x = 100
+  circle.y = 100
+  circle.radius = 50
+
+  for x in range(0, 5)
+    circle.x = 100+(x*10)
+    draw(circle)
+  end
