@@ -97,7 +97,6 @@ Result
   circle.radius = 50
 
   for x in range(0, 5)
-    circle.x = 100+(x*10)
     draw(circle)
   end
 ```
